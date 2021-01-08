@@ -1,7 +1,7 @@
 # Economics of Network and Service Industries
 
 <p align="center">
-<img src="https://github.com/samuelexferri/unibg-ers/blob/master/images/network.png" width="200">
+<img src="https://github.com/samuelexferri/unibg-ers/blob/main/images/network.png" width="200">
 </p>
 
 Economics of Network and Service Industries project
